@@ -1,0 +1,30 @@
+[
+    {
+      "report_name": "Sales Summary Report",
+      "report_description": "Monthly sales report",
+      "filters": [
+        {
+          "filter_name": "region",
+          "filter_type": "dropdown_list",
+          "filter_list_values": "Europe,Asia,Africa,South America"
+        }
+      ],
+      "report_generation_query": "SELECT * FROM sales_summary_table WHERE region = %s",
+      "report_generation_output_table": "sales_summary_table",
+      "report_schema": [
+        {
+          "col_name": "category",
+          "col_type": "string"
+        },
+        {
+          "col_name": "sales",
+          "col_type": "integer"
+        },
+        {
+          "col_name": "total_quantity",
+          "col_type": "integer"
+        }
+      ]
+    }
+  ]
+  

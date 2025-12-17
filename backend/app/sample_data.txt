@@ -1,0 +1,151 @@
+[
+  {
+    "email": "dr.arjun@hospital.com",
+    "password": "Test@123",
+    "first_name": "Arjun",
+    "last_name": "Mehta",
+    "is_doctor": true,
+    "phone": "9000000001",
+    "specialization": "Cardiology"
+  },
+  {
+    "email": "dr.neha@hospital.com",
+    "password": "Test@123",
+    "first_name": "Neha",
+    "last_name": "Sharma",
+    "is_doctor": true,
+    "phone": "9000000002",
+    "specialization": "Neurology"
+  },
+  {
+    "email": "dr.rohit@hospital.com",
+    "password": "Test@123",
+    "first_name": "Rohit",
+    "last_name": "Verma",
+    "is_doctor": true,
+    "phone": "9000000003",
+    "specialization": "Orthopedics"
+  },
+  {
+    "email": "dr.priya@hospital.com",
+    "password": "Test@123",
+    "first_name": "Priya",
+    "last_name": "Iyer",
+    "is_doctor": true,
+    "phone": "9000000004",
+    "specialization": "Dermatology"
+  },
+  {
+    "email": "dr.sanjay@hospital.com",
+    "password": "Test@123",
+    "first_name": "Sanjay",
+    "last_name": "Gupta",
+    "is_doctor": true,
+    "phone": "9000000005",
+    "specialization": "General Medicine"
+  }
+]
+
+
+
+
+
+
+
+
+PATIENTS:
+
+
+
+[
+  {
+    "email": "patient1@gmail.com",
+    "password": "Test@123",
+    "first_name": "Rahul",
+    "last_name": "Patel",
+    "is_doctor": false,
+    "phone": "9100000001",
+    "specialization": null
+  },
+  {
+    "email": "patient2@gmail.com",
+    "password": "Test@123",
+    "first_name": "Anita",
+    "last_name": "Desai",
+    "is_doctor": false,
+    "phone": "9100000002",
+    "specialization": null
+  },
+  {
+    "email": "patient3@gmail.com",
+    "password": "Test@123",
+    "first_name": "Vikram",
+    "last_name": "Singh",
+    "is_doctor": false,
+    "phone": "9100000003",
+    "specialization": null
+  },
+  {
+    "email": "patient4@gmail.com",
+    "password": "Test@123",
+    "first_name": "Pooja",
+    "last_name": "Nair",
+    "is_doctor": false,
+    "phone": "9100000004",
+    "specialization": null
+  },
+  {
+    "email": "patient5@gmail.com",
+    "password": "Test@123",
+    "first_name": "Amit",
+    "last_name": "Kumar",
+    "is_doctor": false,
+    "phone": "9100000005",
+    "specialization": null
+  },
+  {
+    "email": "patient6@gmail.com",
+    "password": "Test@123",
+    "first_name": "Sneha",
+    "last_name": "Joshi",
+    "is_doctor": false,
+    "phone": "9100000006",
+    "specialization": null
+  },
+  {
+    "email": "patient7@gmail.com",
+    "password": "Test@123",
+    "first_name": "Manish",
+    "last_name": "Agarwal",
+    "is_doctor": false,
+    "phone": "9100000007",
+    "specialization": null
+  },
+  {
+    "email": "patient8@gmail.com",
+    "password": "Test@123",
+    "first_name": "Kavita",
+    "last_name": "Rao",
+    "is_doctor": false,
+    "phone": "9100000008",
+    "specialization": null
+  },
+  {
+    "email": "patient9@gmail.com",
+    "password": "Test@123",
+    "first_name": "Suresh",
+    "last_name": "Malhotra",
+    "is_doctor": false,
+    "phone": "9100000009",
+    "specialization": null
+  },
+  {
+    "email": "patient10@gmail.com",
+    "password": "Test@123",
+    "first_name": "Nisha",
+    "last_name": "Bansal",
+    "is_doctor": false,
+    "phone": "9100000010",
+    "specialization": null
+  }
+]

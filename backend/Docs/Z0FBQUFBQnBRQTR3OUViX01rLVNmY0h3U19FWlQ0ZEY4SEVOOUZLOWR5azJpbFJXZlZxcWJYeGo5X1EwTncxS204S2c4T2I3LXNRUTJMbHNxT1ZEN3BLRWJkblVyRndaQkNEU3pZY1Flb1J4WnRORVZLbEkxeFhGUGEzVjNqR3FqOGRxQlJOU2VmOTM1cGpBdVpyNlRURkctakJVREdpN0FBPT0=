@@ -1,0 +1,39 @@
+[
+    {
+        "report_name": "Sales Region Report",
+        "report_description": "Monthly sales report",
+        "filters": [
+            {
+                "filter_name": "region",
+                "filter_type": "dropdown_list",
+                "filter_list_values": "Europe,Asia,Africa,South America"
+            },
+                {
+                "filter_name": "report_date",
+                "filter_type": "datetime"
+            },
+            {
+                "filter_name": "category",
+                "filter_type": "dropdown_list",
+                "filter_list_values": "Electronics,Clothing,Automobile,Home Appliances"
+            }
+
+        ],
+        "report_generation_query": "SELECT * FROM sales_region_table WHERE region = %s AND report_date = %s AND category= %s",
+        "report_generation_output_table": "sales_region_table",
+        "report_schema": [
+            {
+                "col_name": "category",
+                "col_type": "string"
+            },
+            {
+                "col_name": "category",
+                "col_type": "integer"
+            },
+            {
+                "col_name": "total_quantity",
+                "col_type": "integer"
+            }
+        ]
+    }
+]
